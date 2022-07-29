@@ -1,6 +1,5 @@
 Welcome to the DBStudioLite wiki!
 
-Application Usage
 ## Databases connectivity
 ![Databases connectivity](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/Aspose.Words.532e7040-f552-43df-a7a6-02b8d8ca361d.001.png)
 
@@ -17,3 +16,7 @@ Application Usage
 ![JSON Editor](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/Aspose.Words.532e7040-f552-43df-a7a6-02b8d8ca361d.007.png)
 ## XML Editor
 ![XML Editor](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/Aspose.Words.532e7040-f552-43df-a7a6-02b8d8ca361d.008.png)
+## Built-in Snippets List
+![Snippets List](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/SnippetsList.png)
+## Snippets Editor
+![Snippets Editor](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/SnippetsEditor.png)
