@@ -2,6 +2,8 @@ Welcome to the DBStudioLite wiki!
 
 ## Databases connectivity
 ![Databases connectivity](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/Aspose.Words.532e7040-f552-43df-a7a6-02b8d8ca361d.001.png)
+## Switch Connections
+![Switch Connections](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/SwitchConnections.png)
 
 ![Connection properties](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/Aspose.Words.532e7040-f552-43df-a7a6-02b8d8ca361d.002.png)
 
@@ -20,3 +22,5 @@ Welcome to the DBStudioLite wiki!
 ![Snippets List](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/SnippetsList.png)
 ## Snippets Editor
 ![Snippets Editor](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/SnippetsEditor.png)
+## About Me
+![About Me](https://github.com/tmasabari/DBStudioLite/blob/main/Documents/AboutMe.png)
